@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>New Year 2027 | Alishaa</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- OPENING SCREEN -->
+
+    <section id="intro">
+
+        <div class="intro-content">
+
+            <p class="intro-small">
+                ✦ SOMETHING SPECIAL AWAITS ✦
+            </p>
+
+            <h1>
+                Do you want a surprise from
+                <span>Alishaa?</span>
+            </h1>
+
+            <div class="gift">🎁</div>
+
+            <button class="choice-btn" id="yesBtn">
+                YES ✨
+            </button>
+
+            <button class="choice-btn second-btn" id="definitelyBtn">
+                DEFINITELY YESSS 💛
+            </button>
+
+            <p class="intro-footer">
+                Choose your answer to continue...
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN CELEBRATION WEBSITE -->
+
+    <main id="mainWebsite" hidden>
+
+        <!-- BACKGROUND MUSIC -->
+
+        <button id="musicBtn">♫ Play Music</button>
+
+        <audio id="backgroundMusic" loop>
+            <source src="music/piano.mp3" type="audio/mpeg">
+        </audio>
+
+
+        <!-- HOME SECTION -->
+
+        <section id="home">
+
+            <canvas id="fireworks"></canvas>
+
+            <p class="subtitle">
+                ✦ A NEW CHAPTER BEGINS ✦
+            </p>
+
+            <h1>HAPPY NEW YEAR</h1>
+
+            <h2 class="year">2027</h2>
+
+            <p class="welcome-message">
+                May your year be filled with happiness,
+                success and beautiful beginnings.
+            </p>
+
+            <a href="#countdown" class="explore-btn">
+                Explore the Celebration ↓
+            </a>
+
+        </section>
+
+
+        <!-- COUNTDOWN SECTION -->
+
+        <section id="countdown">
+
+            <h2>COUNTING DOWN TO 2027</h2>
+
+            <div class="timer">
+
+                <div>
+                    <span id="days">00</span>
+                    <p>Days</p>
+                </div>
+
+                <div>
+                    <span id="hours">00</span>
+                    <p>Hours</p>
+                </div>
+
+                <div>
+                    <span id="minutes">00</span>
+                    <p>Minutes</p>
+                </div>
+
+                <div>
+                    <span id="seconds">00</span>
+                    <p>Seconds</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- VIDEO MEMORY GALLERY -->
+
+        <section id="gallery">
+
+            <h2>A BEAUTIFUL MEMORY</h2>
+
+            <p>
+                Some moments deserve to be remembered forever.
+            </p>
+
+            <div class="gallery-container">
+
+                <video controls playsinline preload="metadata"
+                       class="memory-video">
+
+                    <source src="videos/memory.mp4" type="video/mp4">
+
+                    Your browser does not support video playback.
+
+                </video>
+
+            </div>
+
+        </section>
+
+
+        <!-- LETTER SECTION -->
+
+        <section id="letter-section">
+
+            <h2>A LITTLE SURPRISE FOR YOU</h2>
+
+            <p>Something special is waiting inside...</p>
+
+            <div class="envelope" id="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter" id="letter">
+
+                    <h3>Dear You,</h3>
+
+                    <p id="typedMessage"></p>
+
+                </div>
+
+                <div class="envelope-front"></div>
+
+                <div class="envelope-flap"></div>
+
+                <div class="seal">✦</div>
+
+            </div>
+
+            <p>Click the envelope to open your letter ✨</p>
+
+        </section>
+
+
+        <!-- FINAL SURPRISE -->
+
+        <section id="surprise">
+
+            <h2>ONE LAST THING...</h2>
+
+            <button id="surpriseBtn">
+                Reveal Your Surprise ✨
+            </button>
+
+            <div id="finalMessage"></div>
+
+        </section>
+
+
+        <!-- SHARE SECTION -->
+
+        <section id="share">
+
+            <h2>SPREAD THE HAPPINESS</h2>
+
+            <p>
+                Share this celebration with someone special.
+            </p>
+
+            <button id="shareBtn">
+                Share New Year Wishes ♡
+            </button>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+            ✦ Made with love for 2027 ✦
+        </footer>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
